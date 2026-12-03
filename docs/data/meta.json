@@ -1,14 +1,14 @@
 {
  "updated": "2026-12-03",
- "live_postings": 3471,
- "employers": 1362,
- "avg_age_days": 46.6,
+ "live_postings": 3394,
+ "employers": 1345,
+ "avg_age_days": 47.1,
  "median_age_days": 21.0,
- "pct_over_60d": 25.2,
- "quarantined": 239,
- "quarantine_rate": 0.0644,
- "postings_published": 3471,
+ "pct_over_60d": 25.5,
+ "quarantined": 240,
+ "quarantine_rate": 0.066,
+ "postings_published": 3394,
  "matcher_precision": null,
  "matcher_recall": null,
- "desc_truncated_pct": 99.3
+ "desc_truncated_pct": 99.4
 }
